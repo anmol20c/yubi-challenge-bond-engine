@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
 **Candidate Name:** Anmol Choudhary
-**Institution & Roll Identifier:** Vellore Institute of Technology | `<YOUR REG. NO.>`
-**GitHub Repository Link:** `<YOUR REPO URL>`
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10825
+**GitHub Repository Link:** https://github.com/anmol20c/yubi-challenge-bond-engine
 **Target Commit Hash:** `<output of make sha>`
 
 ## 1. Problem Definition
