@@ -3,7 +3,7 @@
 **Candidate Name:** Anmol Choudhary
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10825
 **GitHub Repository Link:** https://github.com/anmol20c/yubi-challenge-bond-engine
-**Target Commit Hash:** `<output of make sha>`
+**Target Commit Hash:** 8e2b6a5711c1aea36ad6df016de01398b059643d
 
 ## 1. Problem Definition
 Turn a term sheet plus market data into price, yield, accrued interest, risk and demand sensitivity, deterministically and at volume. The hard part is conventions (day counts, business-day rolls, end-of-month, stubs) and numerical trust: identical input must give identical bits on any machine.
