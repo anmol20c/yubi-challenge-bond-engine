@@ -1,0 +1,7 @@
+# Test-time dependencies only. The engine itself uses the Python standard library
+# exclusively (zero third-party runtime dependencies), so there is nothing to drift.
+iniconfig==2.3.0
+packaging==26.3
+pluggy==1.6.0
+Pygments==2.21.0
+pytest==9.1.1

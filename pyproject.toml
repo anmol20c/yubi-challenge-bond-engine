@@ -1,0 +1,16 @@
+[project]
+name = "yubi-bonds"
+version = "1.0.0"
+description = "Deterministic, high-precision bond pricing engine (Yubi Challenge, Problem 1)"
+requires-python = ">=3.12,<3.14"
+dependencies = []          # stdlib only: nothing to pin, nothing to break
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
